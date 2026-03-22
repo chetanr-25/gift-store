@@ -120,6 +120,39 @@ img {
     color: var(--text-white);
 }
 
+.btn-outline-gold {
+    background-color: transparent;
+    color: var(--primary-green);
+    border: 1px solid var(--secondary-gold);
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.btn-outline-gold::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 100%;
+    background-color: var(--secondary-gold);
+    transition: all 0.4s ease;
+    z-index: -1;
+}
+
+.btn-outline-gold:hover {
+    color: var(--text-white);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 15px rgba(212, 175, 55, 0.3);
+    border-color: transparent;
+}
+
+.btn-outline-gold:hover::before {
+    width: 100%;
+}
+
 /* ==========================================================================
    Navigation Bar
    ========================================================================== */
